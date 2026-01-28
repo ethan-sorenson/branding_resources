@@ -1,0 +1,422 @@
+/* 
+ * eOne Partner Report Styles
+ * Brand-compliant styling for partner health reports
+ * Version: 1.0
+ */
+
+/* ===========================
+   COLOR PALETTE
+   =========================== */
+:root {
+  /* Primary Colors */
+  --eone-blue: #3533FF;
+  --eone-blue-med: #33B6FF;
+  --eone-blue-light: #B0F2FF;
+  --eone-green: #6AFF96;
+  --eone-green-text: #4CD97A;
+  --eone-orange: #FF5A26;
+  --eone-yellow: #FFEB55;
+  
+  /* Neutrals */
+  --eone-white: #FFFFFF;
+  --eone-black: #000000;
+  --eone-grey-1: #F4F4F4;
+  --eone-grey-3: #C7C9CA;
+  --eone-grey-4: #929395;
+  --eone-grey-5: #767676;
+  --eone-grey-7: #313131;
+  --eone-grey-border: #E2E2E4;
+  
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+}
+
+/* ===========================
+   BASE STYLES
+   =========================== */
+body {
+  font-family: 'Inter', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  background-color: var(--eone-white);
+  color: var(--eone-grey-7);
+  line-height: 1.6;
+  margin: 0;
+  padding: var(--spacing-lg);
+}
+
+.report-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===========================
+   TYPOGRAPHY
+   =========================== */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--eone-black);
+  font-weight: 700;
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+h2 {
+  font-size: 2rem;
+  margin-top: var(--spacing-xl);
+  margin-bottom: var(--spacing-md);
+}
+
+h3 {
+  font-size: 1.5rem;
+  margin-top: var(--spacing-lg);
+}
+
+h4 {
+  font-size: 1.25rem;
+}
+
+p {
+  margin-bottom: var(--spacing-md);
+  color: var(--eone-grey-7);
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--eone-grey-4);
+  margin-top: var(--spacing-xs);
+}
+
+/* ===========================
+   HEADER & SECTIONS
+   =========================== */
+.report-header {
+  margin-bottom: var(--spacing-xl);
+  padding-bottom: var(--spacing-lg);
+  border-bottom: 2px solid var(--eone-grey-border);
+}
+
+.report-meta {
+  font-size: 0.875rem;
+  color: var(--eone-grey-4);
+  margin-top: var(--spacing-sm);
+}
+
+section {
+  margin-bottom: var(--spacing-xl);
+}
+
+.section-divider {
+  height: 1px;
+  background-color: var(--eone-grey-border);
+  margin: var(--spacing-xl) 0;
+  border: none;
+}
+
+/* ===========================
+   TABLES
+   =========================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--spacing-lg) 0;
+}
+
+thead {
+  background-color: var(--eone-grey-1);
+}
+
+th {
+  text-align: left;
+  padding: var(--spacing-sm);
+  font-weight: 700;
+  color: var(--eone-black);
+  border: 1px solid var(--eone-grey-border);
+}
+
+td {
+  padding: var(--spacing-sm);
+  color: var(--eone-grey-7);
+  border: 1px solid var(--eone-grey-border);
+}
+
+tbody tr:hover {
+  background-color: var(--eone-grey-1);
+}
+
+/* Table totals row */
+tr.table-total {
+  background-color: var(--eone-grey-1);
+  font-weight: 700;
+}
+
+/* ===========================
+   METRIC CARDS
+   =========================== */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-lg);
+  margin: var(--spacing-lg) 0;
+}
+
+.metric-card {
+  padding: var(--spacing-lg);
+  background-color: var(--eone-white);
+  border: 1px solid var(--eone-grey-border);
+  border-radius: 4px;
+}
+
+.metric-label {
+  font-size: 0.875rem;
+  color: var(--eone-grey-4);
+  margin-bottom: var(--spacing-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.metric-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--eone-blue);
+  line-height: 1;
+}
+
+.metric-value.large {
+  font-size: 3rem;
+}
+
+.metric-value.medium {
+  font-size: 2rem;
+}
+
+/* ===========================
+   CALLOUT BOXES
+   =========================== */
+.callout {
+  padding: var(--spacing-lg);
+  margin: var(--spacing-lg) 0;
+  border-radius: 4px;
+  background-color: var(--eone-grey-1);
+}
+
+.callout-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--eone-black);
+  margin-bottom: var(--spacing-sm);
+}
+
+.callout.info {
+  background-color: var(--eone-grey-1);
+  border-left: 4px solid var(--eone-blue);
+}
+
+.callout.success {
+  background-color: var(--eone-grey-1);
+  border-left: 4px solid var(--eone-green);
+}
+
+.callout.warning {
+  background-color: var(--eone-grey-1);
+  border-left: 4px solid var(--eone-yellow);
+}
+
+.callout.danger {
+  background-color: var(--eone-grey-1);
+  border-left: 4px solid var(--eone-orange);
+}
+
+/* ===========================
+   STATUS BADGES
+   =========================== */
+.status-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 3px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.status-excellent {
+  background-color: var(--eone-green);
+  color: var(--eone-black);
+}
+
+.status-strong {
+  background-color: var(--eone-blue-light);
+  color: var(--eone-black);
+}
+
+.status-monitor {
+  background-color: var(--eone-yellow);
+  color: var(--eone-black);
+}
+
+.status-low {
+  background-color: var(--eone-orange);
+  color: var(--eone-white);
+}
+
+/* ===========================
+   LISTS
+   =========================== */
+ul, ol {
+  margin: var(--spacing-md) 0;
+  padding-left: var(--spacing-lg);
+}
+
+li {
+  margin-bottom: var(--spacing-sm);
+  color: var(--eone-grey-7);
+}
+
+ul.clean-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.clean-list li::before {
+  content: "•";
+  color: var(--eone-blue);
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+/* ===========================
+   EMPHASIS & HIGHLIGHTS
+   =========================== */
+strong, .bold {
+  font-weight: 700;
+  color: var(--eone-black);
+}
+
+.text-blue {
+  color: var(--eone-blue);
+}
+
+.text-green {
+  color: var(--eone-green-text);
+}
+
+.text-orange {
+  color: var(--eone-orange);
+}
+
+.text-yellow {
+  color: var(--eone-yellow);
+}
+
+.text-muted {
+  color: var(--eone-grey-4);
+}
+
+/* ===========================
+   CHARTS & VISUALIZATIONS
+   =========================== */
+.chart-container {
+  margin: var(--spacing-lg) 0;
+  padding: var(--spacing-lg);
+  background-color: var(--eone-white);
+}
+
+.chart-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--eone-black);
+  margin-bottom: var(--spacing-md);
+}
+
+/* ===========================
+   GRID LAYOUTS
+   =========================== */
+.grid-2col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  margin: var(--spacing-lg) 0;
+}
+
+.grid-3col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+  margin: var(--spacing-lg) 0;
+}
+
+@media (max-width: 768px) {
+  .grid-2col,
+  .grid-3col {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===========================
+   FOOTER
+   =========================== */
+.report-footer {
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--eone-grey-border);
+  text-align: right;
+}
+
+.report-attribution {
+  font-size: 0.875rem;
+  color: var(--eone-grey-5);
+}
+
+/* ===========================
+   UTILITY CLASSES
+   =========================== */
+.mt-sm { margin-top: var(--spacing-sm); }
+.mt-md { margin-top: var(--spacing-md); }
+.mt-lg { margin-top: var(--spacing-lg); }
+.mt-xl { margin-top: var(--spacing-xl); }
+
+.mb-sm { margin-bottom: var(--spacing-sm); }
+.mb-md { margin-bottom: var(--spacing-md); }
+.mb-lg { margin-bottom: var(--spacing-lg); }
+.mb-xl { margin-bottom: var(--spacing-xl); }
+
+.p-sm { padding: var(--spacing-sm); }
+.p-md { padding: var(--spacing-md); }
+.p-lg { padding: var(--spacing-lg); }
+
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+
+/* ===========================
+   PRINT STYLES
+   =========================== */
+@media print {
+  body {
+    padding: 0;
+  }
+  
+  .report-container {
+    max-width: 100%;
+  }
+  
+  section {
+    page-break-inside: avoid;
+  }
+  
+  h2 {
+    page-break-after: avoid;
+  }
+  
+  table {
+    page-break-inside: avoid;
+  }
+}
